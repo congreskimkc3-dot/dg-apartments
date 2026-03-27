@@ -1,0 +1,174 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0a1a2f, #1e3c72, #2a5298);
+    color: #f0f0f0;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #ff6a00, #ee0979);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: #fff;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px;
+    background: url('images/bg.jpg') no-repeat center;
+    background-size: cover;
+    color: #fff;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+/* Courses */
+.courses {
+    text-align: center;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    padding: 40px 20px;
+    border-radius: 15px;
+}
+
+.card {
+    display: inline-block;
+    margin: 15px;
+    background: #fff;
+    color: #333;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+.card p {
+    font-weight: bold;
+    margin: 10px;
+    color: #444;
+}
+
+/* Profile */
+.profile {
+    text-align: center;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    padding: 40px 20px;
+    border-radius: 15px;
+}
+
+.profile img {
+    width: 150px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+}
+
+/* Form */
+form {
+    text-align: center;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+input, textarea {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 250px;
+    border: 2px solid #fff;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #a1c4fd, #c2e9fb);
+}
+
+/* Container */
+.container {
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Main Image */
+.main-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+/* Grid layout */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Facility Section */
+.facility-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+    border-radius: 15px;
+}
+
+.item {
+    text-align: center;
+    width: 220px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.item:hover {
+    transform: translateY(-5px);
+}
+
+.item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+   
